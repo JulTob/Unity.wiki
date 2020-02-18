@@ -1,5 +1,6 @@
 # Unity Engine
 
-Game development program.
-Uses **`C#`**.
+🔲 Unity is a game engine.   
+⬛️ Game development program. 
+▫️ Uses **`C#`**.
 
